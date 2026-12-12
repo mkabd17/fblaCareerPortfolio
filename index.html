@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="FBLA Career Portfolio — Mikaella Abdullayeva — Neurosurgery" />
+  <meta name="description" content="FBLA Career Portfolio — Mikaella Abdullayeva — Neurosurgery — Wisconsin Secondary Division" />
   <meta name="author" content="Mikaella Abdullayeva" />
-  <title>Neurosurgery Career Portfolio — Mikaella Abdullayeva | FBLA</title>
+  <title>Neurosurgery Career Portfolio — Mikaella Abdullayeva | FBLA 2026–2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -22,7 +22,7 @@
   <div class="nav-inner">
     <a href="#hero" class="nav-logo">
       <span class="nav-logo-name">Mikaella Abdullayeva</span>
-      <span class="nav-logo-sub">FBLA Career Portfolio · Neurosurgery</span>
+      <span class="nav-logo-sub">FBLA Career Portfolio · Wisconsin · 2026–2027</span>
     </a>
     <div class="nav-links">
       <a href="#resume">Resume</a>
@@ -55,24 +55,25 @@
     <div class="hero-text">
       <div class="hero-eyebrow">
         <div class="hero-eyebrow-line"></div>
-        <span class="hero-eyebrow-text">FBLA Career Portfolio · Wisconsin · 2024–2025</span>
+        <span class="hero-eyebrow-text">FBLA Career Portfolio · Wisconsin · 2026–2027</span>
       </div>
-
       <h1 class="hero-headline">
         The Science of the<br/>
         <em>Human Brain.</em><br/>
         The Future of Medicine.
       </h1>
-
       <p class="hero-subheadline">
-        A career portfolio exploring neurosurgery through personal experience,
-        career research, education, and professional readiness.
+        A career portfolio exploring neurosurgery through direct patient care experience,
+        clinical research, education, and professional development.
       </p>
-
       <div class="hero-meta">
         <div class="hero-meta-item">
           <span class="hero-meta-label">Student</span>
           <span class="hero-meta-value">Mikaella Abdullayeva</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">School</span>
+          <span class="hero-meta-value">Cedarburg High School, Class of 2027</span>
         </div>
         <div class="hero-meta-item">
           <span class="hero-meta-label">Competition</span>
@@ -82,67 +83,148 @@
           <span class="hero-meta-label">Career Focus</span>
           <span class="hero-meta-value">Neurosurgeon</span>
         </div>
-        <div class="hero-meta-item">
-          <span class="hero-meta-label">Career Field</span>
-          <span class="hero-meta-value">Medicine &amp; Surgery</span>
-        </div>
       </div>
-
       <div class="hero-buttons">
         <a href="#resume" class="btn btn-primary">View Resume</a>
         <a href="#career-research" class="btn btn-outline">Career Research</a>
       </div>
     </div>
 
+    <!-- Clean neurosurgery-themed SVG illustration replacing the brain blob -->
     <div class="hero-visual">
-      <div class="hero-brain-svg">
-        <svg viewBox="0 0 460 345" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+      <div class="hero-illustration">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" aria-label="Neurosurgery illustration">
           <defs>
-            <radialGradient id="bgGrad" cx="50%" cy="50%" r="60%">
-              <stop offset="0%" stop-color="#1a3a5c"/>
+            <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0d1f38"/>
               <stop offset="100%" stop-color="#091420"/>
-            </radialGradient>
-            <radialGradient id="brainGrad" cx="40%" cy="35%" r="65%">
-              <stop offset="0%" stop-color="#2a6b7c"/>
-              <stop offset="45%" stop-color="#168C91" stop-opacity="0.85"/>
-              <stop offset="100%" stop-color="#0d4a50"/>
-            </radialGradient>
-            <radialGradient id="brainGrad2" cx="60%" cy="35%" r="65%">
-              <stop offset="0%" stop-color="#1e5f6a"/>
-              <stop offset="45%" stop-color="#127a7e" stop-opacity="0.85"/>
-              <stop offset="100%" stop-color="#0a3d42"/>
-            </radialGradient>
-            <filter id="softGlow">
-              <feGaussianBlur stdDeviation="6" result="blur"/>
-              <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+            </linearGradient>
+            <linearGradient id="brainFill" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1e6a70"/>
+              <stop offset="100%" stop-color="#0f4a50"/>
+            </linearGradient>
+            <linearGradient id="gyrusGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#2a8c92"/>
+              <stop offset="100%" stop-color="#168C91"/>
+            </linearGradient>
+            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="4" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
             </filter>
           </defs>
-          <rect width="460" height="345" fill="url(#bgGrad)"/>
-          <g opacity="0.06" stroke="#4af">
-            <line x1="0" y1="57" x2="460" y2="57" stroke-width="0.5"/><line x1="0" y1="114" x2="460" y2="114" stroke-width="0.5"/>
-            <line x1="0" y1="171" x2="460" y2="171" stroke-width="0.5"/><line x1="0" y1="228" x2="460" y2="228" stroke-width="0.5"/>
-            <line x1="0" y1="285" x2="460" y2="285" stroke-width="0.5"/><line x1="76" y1="0" x2="76" y2="345" stroke-width="0.5"/>
-            <line x1="153" y1="0" x2="153" y2="345" stroke-width="0.5"/><line x1="230" y1="0" x2="230" y2="345" stroke-width="0.5"/>
-            <line x1="307" y1="0" x2="307" y2="345" stroke-width="0.5"/><line x1="384" y1="0" x2="384" y2="345" stroke-width="0.5"/>
+
+          <!-- Background -->
+          <rect width="480" height="360" fill="url(#bgGrad)" rx="16"/>
+
+          <!-- Subtle grid -->
+          <g stroke="rgba(255,255,255,0.03)" stroke-width="1">
+            <line x1="0" y1="60" x2="480" y2="60"/><line x1="0" y1="120" x2="480" y2="120"/>
+            <line x1="0" y1="180" x2="480" y2="180"/><line x1="0" y1="240" x2="480" y2="240"/>
+            <line x1="0" y1="300" x2="480" y2="300"/>
+            <line x1="80" y1="0" x2="80" y2="360"/><line x1="160" y1="0" x2="160" y2="360"/>
+            <line x1="240" y1="0" x2="240" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/>
+            <line x1="400" y1="0" x2="400" y2="360"/>
           </g>
-          <ellipse cx="230" cy="155" rx="135" ry="110" fill="rgba(22,140,145,0.1)" filter="url(#softGlow)"/>
-          <path d="M 230 95 C 210 92,182 90,160 98 C 138 106,118 120,108 138 C 96 158,95 180,100 198 C 106 218,120 230,138 238 C 155 246,175 248,195 245 C 210 243,225 238,230 232 Z" fill="url(#brainGrad)" opacity="0.92"/>
-          <path d="M 230 95 C 250 92,278 90,300 98 C 322 106,342 120,352 138 C 364 158,365 180,360 198 C 354 218,340 230,322 238 C 305 246,285 248,265 245 C 250 243,235 238,230 232 Z" fill="url(#brainGrad2)" opacity="0.92"/>
-          <line x1="230" y1="95" x2="230" y2="232" stroke="rgba(0,0,0,0.5)" stroke-width="2.5"/>
-          <g stroke="rgba(255,255,255,0.18)" stroke-width="1.2" fill="none">
-            <path d="M 170 108 C 162 118,148 128,140 142"/><path d="M 155 118 C 148 130,140 148,136 164"/>
-            <path d="M 198 115 C 192 128,185 145,182 162"/><path d="M 215 105 C 212 118,208 134,205 152"/>
-            <path d="M 290 108 C 298 118,312 128,320 142"/><path d="M 305 118 C 312 130,320 148,324 164"/>
-            <path d="M 262 115 C 268 128,275 145,278 162"/><path d="M 245 105 C 248 118,252 134,255 152"/>
+
+          <!-- Outer glow halo -->
+          <ellipse cx="240" cy="162" rx="128" ry="100" fill="rgba(22,140,145,0.07)" filter="url(#glow)"/>
+
+          <!-- ── BRAIN OUTLINE (clean anatomical silhouette) ── -->
+          <!-- Left hemisphere -->
+          <path d="
+            M 240,78
+            C 224,74 204,72 186,78
+            C 166,85 148,98 136,116
+            C 122,136 118,158 122,178
+            C 126,198 138,214 154,224
+            C 168,233 184,236 200,234
+            C 212,232 224,226 232,218
+            L 232,218 C 234,215 236,212 240,210
+          " fill="url(#brainFill)" stroke="rgba(22,140,145,0.6)" stroke-width="1.5"/>
+
+          <!-- Right hemisphere -->
+          <path d="
+            M 240,78
+            C 256,74 276,72 294,78
+            C 314,85 332,98 344,116
+            C 358,136 362,158 358,178
+            C 354,198 342,214 326,224
+            C 312,233 296,236 280,234
+            C 268,232 256,226 248,218
+            L 248,218 C 246,215 244,212 240,210
+          " fill="url(#brainFill)" stroke="rgba(22,140,145,0.6)" stroke-width="1.5"/>
+
+          <!-- Interhemispheric fissure -->
+          <line x1="240" y1="78" x2="240" y2="210" stroke="rgba(0,0,0,0.5)" stroke-width="2"/>
+
+          <!-- ── GYRI (folding ridges) — left ── -->
+          <g fill="none" stroke="url(#gyrusGrad)" stroke-width="2" stroke-linecap="round" opacity="0.7">
+            <path d="M 186,88 C 174,96 162,110 155,126"/>
+            <path d="M 170,96 C 157,108 147,124 142,142"/>
+            <path d="M 155,118 C 144,132 136,150 133,168"/>
+            <path d="M 142,146 C 133,162 128,178 128,194"/>
+            <path d="M 200,82 C 192,96 186,112 183,130"/>
+            <path d="M 185,132 C 178,148 174,165 173,182"/>
+            <path d="M 218,78 C 214,92 210,108 208,126"/>
+            <path d="M 210,130 C 206,148 203,166 202,184"/>
           </g>
-          <path d="M 215 232 C 212 248,210 262,212 275 C 214 285,220 292,230 294 C 240 292,246 285,248 275 C 250 262,248 248,245 232 C 240 236,235 238,230 238 C 225 238,220 236,215 232 Z" fill="rgba(22,140,145,0.6)"/>
-          <ellipse cx="230" cy="268" rx="38" ry="22" fill="rgba(22,100,105,0.5)"/>
-          <g fill="rgba(197,164,109,0.7)">
-            <circle cx="80" cy="145" r="3"/><circle cx="380" cy="145" r="3"/>
-            <circle cx="100" cy="275" r="3"/><circle cx="360" cy="275" r="3"/>
+
+          <!-- ── GYRI — right ── -->
+          <g fill="none" stroke="url(#gyrusGrad)" stroke-width="2" stroke-linecap="round" opacity="0.7">
+            <path d="M 294,88 C 306,96 318,110 325,126"/>
+            <path d="M 310,96 C 323,108 333,124 338,142"/>
+            <path d="M 325,118 C 336,132 344,150 347,168"/>
+            <path d="M 338,146 C 347,162 352,178 352,194"/>
+            <path d="M 280,82 C 288,96 294,112 297,130"/>
+            <path d="M 295,132 C 302,148 306,165 307,182"/>
+            <path d="M 262,78 C 266,92 270,108 272,126"/>
+            <path d="M 270,130 C 274,148 277,166 278,184"/>
           </g>
-          <rect x="0" y="310" width="460" height="35" fill="rgba(0,0,0,0.5)"/>
-          <text x="230" y="332" text-anchor="middle" font-family="'Playfair Display',serif" font-size="11" fill="rgba(255,255,255,0.8)" font-style="italic">Human Brain — Lateral &amp; Superior View</text>
+
+          <!-- ── CEREBELLUM ── -->
+          <ellipse cx="240" cy="232" rx="40" ry="20" fill="rgba(14,74,80,0.85)" stroke="rgba(22,140,145,0.4)" stroke-width="1"/>
+          <g fill="none" stroke="rgba(22,140,145,0.4)" stroke-width="1" stroke-linecap="round">
+            <path d="M 206,232 C 218,224 228,238 240,232 C 252,226 262,238 274,232"/>
+            <path d="M 208,237 C 220,229 230,243 240,237 C 250,231 260,243 272,237"/>
+          </g>
+
+          <!-- ── BRAIN STEM ── -->
+          <path d="M 228,210 C 226,222 224,236 226,248 C 228,258 234,264 240,265 C 246,264 252,258 254,248 C 256,236 254,222 252,210 C 248,214 244,216 240,216 C 236,216 232,214 228,210 Z" fill="rgba(14,74,80,0.9)" stroke="rgba(22,140,145,0.3)" stroke-width="1"/>
+
+          <!-- ── LOBE LABELS ── -->
+          <g font-family="'Inter',sans-serif" font-size="9" fill="rgba(255,255,255,0.5)" text-anchor="middle">
+            <text x="175" y="108">Frontal</text>
+            <text x="138" y="175">Parietal</text>
+            <text x="152" y="228">Temporal</text>
+            <text x="305" y="108">Frontal</text>
+            <text x="342" y="175">Parietal</text>
+            <text x="328" y="228">Temporal</text>
+            <text x="240" y="258">Cerebellum</text>
+          </g>
+
+          <!-- ── SYNAPSE NODES (gold accent dots) ── -->
+          <g fill="rgba(197,164,109,0.8)" filter="url(#glow)">
+            <circle cx="120" cy="155" r="3.5"/>
+            <circle cx="360" cy="155" r="3.5"/>
+            <circle cx="130" cy="200" r="2.5"/>
+            <circle cx="350" cy="200" r="2.5"/>
+            <circle cx="156" cy="232" r="2.5"/>
+            <circle cx="324" cy="232" r="2.5"/>
+          </g>
+
+          <!-- ── CONNECTING LINES to nodes ── -->
+          <g stroke="rgba(197,164,109,0.3)" stroke-width="1" stroke-dasharray="3,3">
+            <line x1="122" y1="178" x2="120" y2="155"/>
+            <line x1="358" y1="178" x2="360" y2="155"/>
+            <line x1="128" y1="194" x2="130" y2="200"/>
+            <line x1="352" y1="194" x2="350" y2="200"/>
+          </g>
+
+          <!-- ── BOTTOM LABEL BAR ── -->
+          <rect x="0" y="316" width="480" height="44" fill="rgba(0,0,0,0.45)" rx="0"/>
+          <line x1="0" y1="316" x2="480" y2="316" stroke="rgba(22,140,145,0.4)" stroke-width="1"/>
+          <text x="240" y="333" text-anchor="middle" font-family="'Playfair Display',serif" font-size="11" fill="rgba(255,255,255,0.75)" font-style="italic">Human Brain — Superior &amp; Lateral View</text>
+          <text x="240" y="350" text-anchor="middle" font-family="'Inter',sans-serif" font-size="8.5" fill="rgba(197,164,109,0.7)" letter-spacing="0.12em">NEUROSURGERY CAREER PORTFOLIO</text>
         </svg>
       </div>
 
@@ -165,7 +247,7 @@
   </div>
   <div class="hero-scroll" id="hero-scroll">
     <span>Scroll</span>
-    <svg viewBox="0 0 24 24" fill="none"><polyline points="6 9 12 15 18 9" stroke="rgba(255,255,255,0.4)" stroke-width="2"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><polyline points="6 9 12 15 18 9" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/></svg>
   </div>
 </section>
 
@@ -184,29 +266,22 @@
 
     <div class="resume-card reveal">
 
+      <!-- Header -->
       <div class="resume-header">
         <div class="resume-name-block">
           <h1 class="resume-name">Mikaella Abdullayeva</h1>
           <div class="resume-contact">
             <span class="resume-contact-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
-              <!-- PLACEHOLDER: email@example.com -->
-              <em class="placeholder">email@example.com</em>
-            </span>
-            <span class="resume-contact-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-              <!-- PLACEHOLDER: (XXX) XXX-XXXX -->
-              <em class="placeholder">(XXX) XXX-XXXX</em>
+              mikaella.abdull145@gmail.com
             </span>
             <span class="resume-contact-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <!-- PLACEHOLDER: City, Wisconsin -->
-              <em class="placeholder">City, Wisconsin</em>
+              Cedarburg, Wisconsin
             </span>
             <span class="resume-contact-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <!-- PLACEHOLDER: linkedin.com/in/your-url -->
-              <em class="placeholder">linkedin.com/in/mikaella-abdullayeva</em>
+              linkedin.com/in/mikaella-abdullayeva
             </span>
           </div>
         </div>
@@ -216,199 +291,265 @@
         </div>
       </div>
 
-      <!-- OBJECTIVE -->
+      <!-- Objective -->
       <div class="resume-section">
         <h3 class="resume-section-title">Objective</h3>
         <p class="resume-objective">
-          <!-- PLACEHOLDER: Pull from LinkedIn summary / About section -->
-          <em class="placeholder">[ Add personal objective statement from LinkedIn — 2–3 sentences describing your goal of pursuing a career in neurosurgery and what drives that ambition. ]</em>
+          A dedicated Cedarburg High School student (Class of 2027) with hands-on clinical experience as a Certified Nursing Assistant, hospital medical screener, and oncology researcher. Committed to pursuing a career in neurosurgery through academic excellence, direct patient care, and ongoing community leadership. Motivated by a commitment to collaborative, compassionate, and evidence-based medicine.
         </p>
       </div>
 
-      <!-- EDUCATION -->
+      <!-- Education -->
       <div class="resume-section">
         <h3 class="resume-section-title">Education</h3>
         <div class="resume-entry">
           <div class="resume-entry-header">
             <div>
-              <div class="resume-entry-title"><!-- PLACEHOLDER: High School Name --><em class="placeholder">High School Name</em></div>
-              <div class="resume-entry-sub"><!-- PLACEHOLDER: City, WI --><em class="placeholder">City, WI</em></div>
+              <div class="resume-entry-title">Cedarburg High School</div>
+              <div class="resume-entry-sub">Cedarburg, Wisconsin</div>
             </div>
-            <div class="resume-entry-date"><em class="placeholder">Expected Graduation: May 20XX</em></div>
+            <div class="resume-entry-date">September 2024 – June 2027 (Expected)</div>
           </div>
           <ul class="resume-bullets">
-            <li><em class="placeholder">GPA: X.XX / 4.0 (or weighted X.XX)</em></li>
-            <li><em class="placeholder">Relevant coursework: AP Biology, AP Chemistry, AP Physics, Pre-Calculus / AP Calculus</em></li>
-            <li><em class="placeholder">[ Add any honors diploma track, dual enrollment, or other academic distinctions ]</em></li>
+            <li>Class of 2027 — Class President (May 2024 – Present)</li>
+            <li>Relevant coursework: Biology, Chemistry, Physics, Mathematics</li>
+            <li>Pursuing pre-medicine academic preparation aligned with medical school prerequisites</li>
           </ul>
         </div>
       </div>
 
-      <!-- ACTIVITIES & LEADERSHIP -->
-      <div class="resume-section">
-        <h3 class="resume-section-title">Activities &amp; Leadership</h3>
-
-        <div class="resume-entry">
-          <div class="resume-entry-header">
-            <div>
-              <div class="resume-entry-title">Future Business Leaders of America (FBLA)</div>
-              <div class="resume-entry-sub"><em class="placeholder">High School Name</em></div>
-            </div>
-            <div class="resume-entry-date"><em class="placeholder">20XX – Present</em></div>
-          </div>
-          <ul class="resume-bullets">
-            <li><em class="placeholder">[ Role / position held, e.g. Member, Chapter Officer ]</em></li>
-            <li><em class="placeholder">[ Specific contributions or competitions entered ]</em></li>
-          </ul>
-        </div>
-
-        <!-- PLACEHOLDER ENTRY — duplicate/edit for each activity from LinkedIn -->
-        <div class="resume-entry">
-          <div class="resume-entry-header">
-            <div>
-              <div class="resume-entry-title"><em class="placeholder">[ Activity / Club / Organization Name ]</em></div>
-              <div class="resume-entry-sub"><em class="placeholder">[ School or Organization ]</em></div>
-            </div>
-            <div class="resume-entry-date"><em class="placeholder">20XX – 20XX</em></div>
-          </div>
-          <ul class="resume-bullets">
-            <li><em class="placeholder">[ Role and key contribution ]</em></li>
-            <li><em class="placeholder">[ Measurable impact or achievement if applicable ]</em></li>
-          </ul>
-        </div>
-
-        <div class="resume-entry">
-          <div class="resume-entry-header">
-            <div>
-              <div class="resume-entry-title"><em class="placeholder">[ Activity / Club / Organization Name ]</em></div>
-              <div class="resume-entry-sub"><em class="placeholder">[ School or Organization ]</em></div>
-            </div>
-            <div class="resume-entry-date"><em class="placeholder">20XX – 20XX</em></div>
-          </div>
-          <ul class="resume-bullets">
-            <li><em class="placeholder">[ Role and key contribution ]</em></li>
-          </ul>
-        </div>
-
-      </div>
-
-      <!-- VOLUNTEER & COMMUNITY SERVICE -->
-      <div class="resume-section">
-        <h3 class="resume-section-title">Volunteer &amp; Community Service</h3>
-        <div class="resume-entry">
-          <div class="resume-entry-header">
-            <div>
-              <div class="resume-entry-title"><em class="placeholder">[ Organization Name ]</em></div>
-              <div class="resume-entry-sub"><em class="placeholder">[ Role / Position ]</em></div>
-            </div>
-            <div class="resume-entry-date"><em class="placeholder">20XX – Present</em></div>
-          </div>
-          <ul class="resume-bullets">
-            <li><em class="placeholder">[ Description of service and impact ]</em></li>
-            <li><em class="placeholder">[ Hours completed or population served, if applicable ]</em></li>
-          </ul>
-        </div>
-        <div class="resume-entry">
-          <div class="resume-entry-header">
-            <div>
-              <div class="resume-entry-title"><em class="placeholder">[ Organization Name ]</em></div>
-              <div class="resume-entry-sub"><em class="placeholder">[ Role / Position ]</em></div>
-            </div>
-            <div class="resume-entry-date"><em class="placeholder">20XX – 20XX</em></div>
-          </div>
-          <ul class="resume-bullets">
-            <li><em class="placeholder">[ Description of service ]</em></li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- WORK EXPERIENCE -->
+      <!-- Experience -->
       <div class="resume-section">
         <h3 class="resume-section-title">Work Experience</h3>
+
         <div class="resume-entry">
           <div class="resume-entry-header">
             <div>
-              <div class="resume-entry-title"><em class="placeholder">[ Employer / Organization ]</em></div>
-              <div class="resume-entry-sub"><em class="placeholder">[ Job Title ]</em></div>
+              <div class="resume-entry-title">Aurora Health Care</div>
+              <div class="resume-entry-sub">Certified Nursing Assistant</div>
             </div>
-            <div class="resume-entry-date"><em class="placeholder">Month 20XX – Month 20XX</em></div>
+            <div class="resume-entry-date">August 2026 – Present</div>
           </div>
           <ul class="resume-bullets">
-            <li><em class="placeholder">[ Key responsibility or accomplishment — start with an action verb ]</em></li>
-            <li><em class="placeholder">[ Second responsibility ]</em></li>
+            <li>Provide direct patient care under physician and RN supervision in a clinical healthcare setting</li>
+            <li>Support patient activities of daily living, vital sign monitoring, and comfort care</li>
+            <li>Maintain strict patient confidentiality and HIPAA compliance in all interactions</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Froedtert Hospital — Pamela Parker Outreach Clinic</div>
+              <div class="resume-entry-sub">Medical Screener</div>
+            </div>
+            <div class="resume-entry-date">July 2026 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Conduct eligibility screenings to determine clients' insurance coverage qualification</li>
+            <li>Serve as front-line receptionist ensuring a welcoming environment for underinsured patients</li>
+            <li>Triage patients effectively, facilitating smooth transitions to physician consultations</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Medical College of Wisconsin — HERO Oncology Research Program</div>
+              <div class="resume-entry-sub">Research Participant</div>
+            </div>
+            <div class="resume-entry-date">July 2026</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Participated in cancer research lab work and clinical case study analysis</li>
+            <li>Collaborated with MCW researchers to develop understanding of oncology and evidence-based medicine</li>
+            <li>Strengthened knowledge of patient-centered care through exposure to academic medical research</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Bella Lei Salon Spa &amp; Boutique</div>
+              <div class="resume-entry-sub">Receptionist</div>
+            </div>
+            <div class="resume-entry-date">October 2025 – November 2026</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Managed high-volume inbound calls, triaging client needs and directing inquiries appropriately</li>
+            <li>Coordinated and scheduled appointments using electronic scheduling systems</li>
+            <li>Verified client information and maintained confidentiality of all records</li>
           </ul>
         </div>
       </div>
 
-      <!-- HONORS & AWARDS -->
+      <!-- Leadership & Activities -->
       <div class="resume-section">
-        <h3 class="resume-section-title">Honors &amp; Awards</h3>
+        <h3 class="resume-section-title">Leadership &amp; Activities</h3>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Cedarburg High School — Class President</div>
+              <div class="resume-entry-sub">Student Government</div>
+            </div>
+            <div class="resume-entry-date">May 2024 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Elected class president for the Class of 2027; represent student body in school governance</li>
+            <li>Lead initiatives to improve school culture, student engagement, and community connection</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">MedConnect</div>
+              <div class="resume-entry-sub">Founder</div>
+            </div>
+            <div class="resume-entry-date">2024 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Founded MedConnect, a student-led organization connecting aspiring medical professionals with healthcare resources and mentorship</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">HOSA — Future Health Professionals</div>
+              <div class="resume-entry-sub">Surgical Technologist State Competitor</div>
+            </div>
+            <div class="resume-entry-date">2024 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Competed at the state level in Surgical Technology — demonstrating knowledge of sterile technique, surgical instruments, and OR protocols</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Cedarburg Education Foundation (CEF)</div>
+              <div class="resume-entry-sub">Student Ambassador</div>
+            </div>
+            <div class="resume-entry-date">November 2024 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Represent the student perspective to the CEF board, advocating for educational programs and enrichment funding</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Kapco — Student Leader</div>
+            </div>
+            <div class="resume-entry-date">2024 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Selected as a student leader through the Kapco program, participating in professional development and community engagement</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Blood Cancer United — Wisconsin</div>
+              <div class="resume-entry-sub">Student Visionary of the Year Candidate</div>
+            </div>
+            <div class="resume-entry-date">July 2026 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Nominated as Student Visionary of the Year candidate, raising awareness and funds for blood cancer research</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-header">
+            <div>
+              <div class="resume-entry-title">Cedarburg Community Scholarship Fund</div>
+              <div class="resume-entry-sub">Youth Representative</div>
+            </div>
+            <div class="resume-entry-date">July 2026 – Present</div>
+          </div>
+          <ul class="resume-bullets">
+            <li>Serve as youth representative, connecting student needs with community scholarship resources</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="resume-section">
+        <h3 class="resume-section-title">Certifications &amp; Awards</h3>
         <div class="honors-grid">
           <div class="honor-item">
-            <div class="honor-name"><em class="placeholder">[ Award / Honor Name ]</em></div>
-            <div class="honor-meta"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
+            <div class="honor-name">Certified Nursing Assistant (CNA)</div>
+            <div class="honor-meta">State of Wisconsin · 2026</div>
           </div>
           <div class="honor-item">
-            <div class="honor-name"><em class="placeholder">[ Award / Honor Name ]</em></div>
-            <div class="honor-meta"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
+            <div class="honor-name">Leadership Award</div>
+            <div class="honor-meta">Cedarburg High School</div>
           </div>
           <div class="honor-item">
-            <div class="honor-name"><em class="placeholder">[ Award / Honor Name ]</em></div>
-            <div class="honor-meta"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
+            <div class="honor-name">HOSA Surgical Technologist — State Competitor</div>
+            <div class="honor-meta">HOSA – Future Health Professionals · 2026</div>
           </div>
           <div class="honor-item">
             <div class="honor-name">FBLA Career Portfolio Competitor</div>
-            <div class="honor-meta">Wisconsin FBLA · 2024–2025</div>
+            <div class="honor-meta">Wisconsin FBLA · 2026–2027</div>
           </div>
         </div>
       </div>
 
-      <!-- TECHNICAL SKILLS -->
+      <!-- Skills -->
       <div class="resume-section">
         <h3 class="resume-section-title">Skills</h3>
         <div class="resume-skills-row">
           <div class="resume-skill-group">
-            <span class="resume-skill-label">Science &amp; Academic</span>
+            <span class="resume-skill-label">Clinical</span>
             <div class="resume-skill-tags">
-              <span class="skill-tag">Biology</span>
-              <span class="skill-tag">Chemistry</span>
-              <span class="skill-tag">Physics</span>
-              <span class="skill-tag">Scientific Research</span>
-              <span class="skill-tag placeholder-tag"><em class="placeholder">[ Add from LinkedIn ]</em></span>
+              <span class="skill-tag">Direct Patient Care</span>
+              <span class="skill-tag">Medical Intensive Care</span>
+              <span class="skill-tag">Patient Triage</span>
+              <span class="skill-tag">Vital Signs</span>
             </div>
           </div>
           <div class="resume-skill-group">
-            <span class="resume-skill-label">Technology</span>
+            <span class="resume-skill-label">Research &amp; Science</span>
             <div class="resume-skill-tags">
-              <span class="skill-tag placeholder-tag"><em class="placeholder">[ e.g. Microsoft Office ]</em></span>
-              <span class="skill-tag placeholder-tag"><em class="placeholder">[ e.g. Google Workspace ]</em></span>
-              <span class="skill-tag placeholder-tag"><em class="placeholder">[ Add from LinkedIn ]</em></span>
+              <span class="skill-tag">Oncology Research</span>
+              <span class="skill-tag">Evidence-Based Medicine</span>
+              <span class="skill-tag">Clinical Case Analysis</span>
             </div>
           </div>
           <div class="resume-skill-group">
-            <span class="resume-skill-label">Languages</span>
+            <span class="resume-skill-label">Professional</span>
             <div class="resume-skill-tags">
-              <span class="skill-tag">English</span>
-              <span class="skill-tag placeholder-tag"><em class="placeholder">[ Add additional languages ]</em></span>
+              <span class="skill-tag">Community Service</span>
+              <span class="skill-tag">Leadership</span>
+              <span class="skill-tag">HIPAA / Confidentiality</span>
+              <span class="skill-tag">Scheduling Systems</span>
             </div>
           </div>
         </div>
       </div>
 
+      <!-- Career connection block -->
       <div class="resume-career-connection">
         <h4>How This Resume Connects to Neurosurgery</h4>
         <div class="connection-grid">
           <div class="connection-item">
-            <div class="connection-label">Academic Rigor</div>
-            <div class="connection-text">Advanced science coursework mirrors the foundational knowledge required for medical school and neurosurgical training.</div>
+            <div class="connection-label">Clinical Foundation</div>
+            <div class="connection-text">CNA certification and hospital experience at Aurora Health Care and Froedtert Hospital provide real patient-care exposure — the same foundation medical schools and residency programs evaluate.</div>
           </div>
           <div class="connection-item">
-            <div class="connection-label">Leadership</div>
-            <div class="connection-text">FBLA and extracurricular leadership build the team-management and communication skills neurosurgeons use daily with OR teams and patients.</div>
+            <div class="connection-label">Research Mindset</div>
+            <div class="connection-text">Participation in the MCW HERO Oncology Research Program demonstrates early exposure to academic medicine and evidence-based practice — essential throughout a neurosurgical career.</div>
           </div>
           <div class="connection-item">
-            <div class="connection-label">Service</div>
-            <div class="connection-text">Volunteer work develops the empathy and patient-centered mindset that defines exceptional physicians.</div>
+            <div class="connection-label">Leadership &amp; Service</div>
+            <div class="connection-text">Class President, MedConnect founder, CEF Ambassador, and community scholarship service demonstrate the leadership and advocacy skills neurosurgeons use every day inside and outside the OR.</div>
           </div>
         </div>
       </div>
@@ -427,15 +568,12 @@
       <span class="section-label">Rubric Area 02</span>
       <h2 class="section-title">Career Research: Neurosurgeon</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Education requirements, duties, employment outlook, compensation, and the challenges of this career — all drawn from authoritative sources.</p>
+      <p class="section-subtitle">Education requirements, duties, employment outlook, compensation, and the challenges of the field — drawn from authoritative sources and cited throughout.</p>
     </div>
 
     <!-- Education Requirements -->
     <div class="research-block reveal">
-      <h3 class="research-block-title">
-        <span class="research-block-icon">🎓</span>
-        Education &amp; Training Requirements
-      </h3>
+      <h3 class="research-block-title"><span class="research-block-icon">🎓</span>Education &amp; Training Requirements</h3>
       <div class="research-timeline-compact">
         <div class="rtc-item">
           <div class="rtc-dot" style="background:var(--gold)"></div>
@@ -448,7 +586,7 @@
           <div class="rtc-dot" style="background:var(--teal)"></div>
           <div class="rtc-body">
             <strong>Medical School — MD or DO (~4 years)</strong>
-            <p>Foundational sciences (Years 1–2) and clinical rotations (Years 3–4). USMLE Steps 1, 2, and 3. Only a small fraction of applicants match into neurosurgery residency annually.</p>
+            <p>Foundational sciences (Years 1–2) and clinical rotations (Years 3–4). USMLE Steps 1, 2, and 3. Only a small fraction of applicants match into neurosurgery residency annually through the NRMP.</p>
           </div>
         </div>
         <div class="rtc-item">
@@ -462,7 +600,7 @@
           <div class="rtc-dot" style="background:var(--gray-300)"></div>
           <div class="rtc-body">
             <strong>Fellowship — Optional (1–2 years)</strong>
-            <p>Advanced subspecialty training in areas such as pediatric neurosurgery, cerebrovascular surgery, functional neurosurgery, or complex spine.</p>
+            <p>Advanced subspecialty training in areas such as pediatric neurosurgery, cerebrovascular surgery, functional neurosurgery, or complex spine surgery.</p>
           </div>
         </div>
       </div>
@@ -476,15 +614,12 @@
 
     <!-- Duties -->
     <div class="research-block reveal">
-      <h3 class="research-block-title">
-        <span class="research-block-icon">🏥</span>
-        Duties &amp; Responsibilities
-      </h3>
+      <h3 class="research-block-title"><span class="research-block-icon">🏥</span>Duties &amp; Responsibilities</h3>
       <div class="duties-grid">
         <div class="duty-card">
           <div class="duty-icon">🔬</div>
           <h4>Diagnosis</h4>
-          <p>Evaluate patients with neurological conditions. Review MRI, CT, and angiography imaging. Determine whether surgical intervention is indicated.</p>
+          <p>Evaluate patients with neurological conditions. Review MRI, CT, and angiography imaging. Determine whether surgical intervention is indicated versus medical management.</p>
         </div>
         <div class="duty-card">
           <div class="duty-icon">⚡</div>
@@ -494,32 +629,29 @@
         <div class="duty-card">
           <div class="duty-icon">🤝</div>
           <h4>Patient Consultation</h4>
-          <p>Discuss diagnosis, surgical risks, expected outcomes, and alternatives with patients and families. Obtain informed consent. Provide pre- and post-operative care.</p>
+          <p>Discuss diagnosis, surgical risks, expected outcomes, and alternatives with patients and families. Obtain informed consent and provide pre- and post-operative care.</p>
         </div>
         <div class="duty-card">
           <div class="duty-icon">👥</div>
           <h4>Team Collaboration</h4>
-          <p>Lead the OR team (anesthesia, scrub technicians, nurses). Coordinate with oncology, neurology, radiology, and critical care on complex cases.</p>
+          <p>Lead the OR team (anesthesia, scrub technicians, nurses). Coordinate with oncology, neurology, radiology, and critical care on complex multidisciplinary cases.</p>
         </div>
         <div class="duty-card">
           <div class="duty-icon">📋</div>
-          <h4>Documentation &amp; Research</h4>
-          <p>Maintain complete medical records. Many neurosurgeons also conduct clinical or basic science research and publish peer-reviewed findings.</p>
+          <h4>Research &amp; Documentation</h4>
+          <p>Maintain complete medical records. Many neurosurgeons also conduct clinical or basic science research and publish peer-reviewed findings to advance the field.</p>
         </div>
         <div class="duty-card">
           <div class="duty-icon">🚨</div>
           <h4>Emergency Response</h4>
-          <p>Provide 24/7 on-call coverage for traumatic brain injuries, acute strokes, spinal cord emergencies, and hemorrhagic events requiring immediate surgery.</p>
+          <p>Provide 24/7 on-call coverage for traumatic brain injuries, acute strokes, spinal cord emergencies, and hemorrhagic events requiring immediate surgical intervention.</p>
         </div>
       </div>
     </div>
 
     <!-- Outlook & Salary -->
     <div class="research-block reveal">
-      <h3 class="research-block-title">
-        <span class="research-block-icon">📊</span>
-        Employment Outlook &amp; Compensation
-      </h3>
+      <h3 class="research-block-title"><span class="research-block-icon">📊</span>Employment Outlook &amp; Compensation</h3>
       <div class="outlook-salary-grid">
         <div class="outlook-col">
           <h4>Employment Outlook</h4>
@@ -530,7 +662,7 @@
           <ul class="research-list">
             <li>An aging U.S. population is increasing demand for neurological surgical care.</li>
             <li>Rural and underserved areas face critical shortages of neurosurgical coverage.</li>
-            <li>Advances in minimally invasive and robotic surgery are expanding the range of surgically treatable conditions.</li>
+            <li>Advances in minimally invasive and robotic surgery continue to expand the range of treatable conditions.</li>
             <li>Approximately 3,500 neurosurgeons practice in the United States <em>(AANS, 2024)</em>.</li>
             <li>Roughly 220–230 new neurosurgery residency positions open annually through the NRMP Match.</li>
           </ul>
@@ -539,7 +671,7 @@
           <h4>Compensation</h4>
           <div class="stat-highlight gold">
             <div class="stat-big">$788K+</div>
-            <div class="stat-desc">Median annual wage for all physicians &amp; surgeons. Neurosurgery consistently ranks among the highest-compensated specialties. <em>(BLS, 2023)</em></div>
+            <div class="stat-desc">Median annual wage, all physicians &amp; surgeons. Neurosurgery consistently ranks among the highest-compensated specialties. <em>(BLS, 2023)</em></div>
           </div>
           <div class="salary-bars">
             <div class="sbar-row">
@@ -558,27 +690,24 @@
               <span class="sbar-val">~$600K</span>
             </div>
             <div class="sbar-row">
-              <span class="sbar-label">Government/VA</span>
+              <span class="sbar-label">Government / VA</span>
               <div class="sbar-track"><div class="sbar-fill" data-width="48%"></div></div>
               <span class="sbar-val">~$450K</span>
             </div>
           </div>
-          <p class="data-note">Figures are estimates from MGMA and Medscape Physician Compensation surveys. Actual compensation varies by geography, subspecialty, and experience. See References.</p>
+          <p class="data-note">Estimates from MGMA and Medscape Physician Compensation surveys. Actual compensation varies by geography, subspecialty, and experience. See References.</p>
         </div>
       </div>
     </div>
 
     <!-- Challenges -->
     <div class="research-block reveal">
-      <h3 class="research-block-title">
-        <span class="research-block-icon">⚠️</span>
-        Challenges of the Field
-      </h3>
+      <h3 class="research-block-title"><span class="research-block-icon">⚠️</span>Challenges of the Field</h3>
       <div class="challenges-grid">
         <div class="challenge-card">
           <div class="challenge-num">01</div>
           <h4>Extreme Length of Training</h4>
-          <p>At 15+ years from college through independent practice, neurosurgery demands sustained commitment through one of the most demanding educational pathways in any profession.</p>
+          <p>At 15+ years from college through independent practice, neurosurgery demands sustained commitment through one of the most demanding educational pathways in medicine.</p>
         </div>
         <div class="challenge-card">
           <div class="challenge-num">02</div>
@@ -588,7 +717,7 @@
         <div class="challenge-card">
           <div class="challenge-num">03</div>
           <h4>Physical &amp; Mental Demands</h4>
-          <p>Long surgeries requiring sustained concentration and fine motor control, unpredictable emergency call, and exposure to patient suffering create significant physical and psychological demands.</p>
+          <p>Long surgeries requiring sustained concentration, unpredictable emergency call, and exposure to patient suffering create significant physical and psychological demands.</p>
         </div>
         <div class="challenge-card">
           <div class="challenge-num">04</div>
@@ -598,12 +727,12 @@
         <div class="challenge-card">
           <div class="challenge-num">05</div>
           <h4>Medico-Legal Exposure</h4>
-          <p>Neurosurgeons face above-average malpractice risk due to the inherently high-stakes nature of brain and spinal surgery. Managing this risk requires meticulous documentation and informed consent.</p>
+          <p>Neurosurgeons face above-average malpractice risk due to the inherently high-stakes nature of brain and spinal surgery, requiring meticulous documentation and consent practices.</p>
         </div>
         <div class="challenge-card">
           <div class="challenge-num">06</div>
-          <h4>Rapid Field Advancement</h4>
-          <p>Neurosurgical techniques and technologies evolve continuously. Surgeons must commit to lifelong learning — mastering new robotic systems, imaging modalities, and treatment protocols throughout their careers.</p>
+          <h4>Lifelong Learning Required</h4>
+          <p>Neurosurgical techniques and technologies evolve continuously. Surgeons must commit to mastering new robotic systems, imaging modalities, and treatment protocols throughout their careers.</p>
         </div>
       </div>
     </div>
@@ -621,81 +750,69 @@
       <span class="section-label">Rubric Area 03</span>
       <h2 class="section-title">Experience &amp; Credentials</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">School and work-based experiences, courses, activities, and leadership that have prepared me for a career in neurosurgery.</p>
+      <p class="section-subtitle">School and work-based experiences, clinical training, research, and leadership — each connected to a specific requirement of a career in neurosurgery.</p>
     </div>
 
     <div class="experience-grid">
 
-      <!-- Courses -->
       <div class="exp-category reveal">
         <div class="exp-cat-header">
-          <div class="exp-cat-icon">📚</div>
-          <h3>Relevant Coursework</h3>
+          <div class="exp-cat-icon">🏥</div>
+          <h3>Clinical Experience</h3>
         </div>
         <div class="exp-entries">
           <div class="exp-entry">
-            <div class="exp-entry-title">AP Biology</div>
-            <div class="exp-entry-connection">Neurosurgery connection: foundational cell biology, genetics, and human physiology essential to medical school curriculum.</div>
+            <div class="exp-entry-title">CNA — Aurora Health Care (Aug 2026–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: direct patient care, vital sign monitoring, and physician-team collaboration mirror the patient-care coordination central to surgical practice.</div>
           </div>
           <div class="exp-entry">
-            <div class="exp-entry-title">AP Chemistry</div>
-            <div class="exp-entry-connection">Neurosurgery connection: biochemistry and pharmacology — critical for understanding drug mechanisms in anesthesia and neurological treatment.</div>
-          </div>
-          <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ AP Physics / Pre-Calculus / other — add from transcript ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ Explain how this course connects to neurosurgery or medical school preparation ]</em></div>
-          </div>
-          <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Additional course ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ Connection to career ]</em></div>
+            <div class="exp-entry-title">Medical Screener — Froedtert Hospital (Jul 2026–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: patient triage and insurance screening at an outreach clinic builds the patient-advocacy and healthcare-access awareness that shapes a compassionate physician.</div>
           </div>
         </div>
       </div>
 
-      <!-- Activities & Leadership -->
-      <div class="exp-category reveal">
-        <div class="exp-cat-header">
-          <div class="exp-cat-icon">🏛️</div>
-          <h3>Activities &amp; Leadership</h3>
-        </div>
-        <div class="exp-entries">
-          <div class="exp-entry">
-            <div class="exp-entry-title">Future Business Leaders of America (FBLA)</div>
-            <div class="exp-entry-connection">Neurosurgery connection: develops professional communication, leadership, and business literacy — skills neurosurgeons use in practice management, research presentation, and team leadership.</div>
-          </div>
-          <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Club / Activity — from LinkedIn ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ How it connects to neurosurgery readiness ]</em></div>
-          </div>
-          <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Club / Activity — from LinkedIn ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ How it connects to neurosurgery readiness ]</em></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Work-Based Learning -->
       <div class="exp-category reveal">
         <div class="exp-cat-header">
           <div class="exp-cat-icon">🔬</div>
-          <h3>Work-Based &amp; Clinical Exposure</h3>
+          <h3>Research Experience</h3>
         </div>
         <div class="exp-entries">
           <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Job, internship, shadowing, or volunteer role in a medical/clinical setting — from LinkedIn ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ What you learned about healthcare, patient interaction, or surgical environments ]</em></div>
-          </div>
-          <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Additional work-based experience ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ Connection to career ]</em></div>
+            <div class="exp-entry-title">HERO Oncology Research Program — Medical College of Wisconsin (Jul 2026)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: lab-based cancer research and clinical case study analysis establish the evidence-based medicine foundation that all academic neurosurgeons build on throughout their careers.</div>
           </div>
         </div>
         <div class="exp-note">
-          <strong>Note for judges:</strong> Clinical shadowing, hospital volunteering, and research exposure are strongly recommended preparation for neurosurgery and will be pursued through the medium-term action plan outlined in this portfolio.
+          Neuro-oncology is a major subspecialty of neurosurgery. Early exposure to oncology research at MCW directly aligns with this career pathway.
         </div>
       </div>
 
-      <!-- Community Service -->
+      <div class="exp-category reveal">
+        <div class="exp-cat-header">
+          <div class="exp-cat-icon">🏛️</div>
+          <h3>Leadership &amp; Activities</h3>
+        </div>
+        <div class="exp-entries">
+          <div class="exp-entry">
+            <div class="exp-entry-title">Class President — Cedarburg High School (May 2024–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: leading a diverse group of peers develops the team leadership skills a neurosurgeon uses daily in the OR, in multidisciplinary rounds, and in departmental administration.</div>
+          </div>
+          <div class="exp-entry">
+            <div class="exp-entry-title">Founder — MedConnect (2024–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: founding and leading a medical student organization demonstrates initiative, vision, and the ability to build programs — qualities of academic neurosurgeons who run labs and train residents.</div>
+          </div>
+          <div class="exp-entry">
+            <div class="exp-entry-title">HOSA Surgical Technologist — State Competitor (2026)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: competing in Surgical Technology at the state level demonstrates direct knowledge of OR sterile technique, surgical instruments, and operating room protocols — the same environment neurosurgeons work in every day.</div>
+          </div>
+          <div class="exp-entry">
+            <div class="exp-entry-title">CEF Student Ambassador (Nov 2024–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: advocating for educational programs reflects the academic and educational advocacy that physician-leaders perform in their communities.</div>
+          </div>
+        </div>
+      </div>
+
       <div class="exp-category reveal">
         <div class="exp-cat-header">
           <div class="exp-cat-icon">🤲</div>
@@ -703,34 +820,38 @@
         </div>
         <div class="exp-entries">
           <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Organization — from LinkedIn ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ Role and impact — hours served, population helped ]</em></div>
+            <div class="exp-entry-title">Blood Cancer United — Student Visionary of the Year Candidate (Jul 2026–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: fundraising and advocacy for blood cancer research aligns directly with the neuro-oncology subspecialty and demonstrates a commitment to cancer medicine beyond the classroom.</div>
           </div>
           <div class="exp-entry">
-            <div class="exp-entry-title"><em class="placeholder">[ Organization — from LinkedIn ]</em></div>
-            <div class="exp-entry-connection"><em class="placeholder">[ Role and impact ]</em></div>
+            <div class="exp-entry-title">Cedarburg Community Scholarship Fund — Youth Representative (Jul 2026–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: representing community educational interests reflects the mentorship and community investment responsibilities of academic physicians.</div>
+          </div>
+          <div class="exp-entry">
+            <div class="exp-entry-title">Kapco Student Leader (2024–Present)</div>
+            <div class="exp-entry-connection">Neurosurgery connection: professional development and community engagement through Kapco reinforces the interpersonal and civic skills essential to physician leadership.</div>
           </div>
         </div>
       </div>
 
-    </div><!-- /experience-grid -->
+    </div>
 
     <!-- Career Action Plan -->
     <div class="action-plan-block reveal">
-      <h3>Career Action Plan: From Student to Neurosurgeon</h3>
-      <p>Each stage of my education is a deliberate step toward the requirements of neurosurgery residency and independent practice.</p>
+      <h3>Career Pathway: From Cedarburg to Neurosurgery</h3>
+      <p>Each experience above is a deliberate step toward the requirements of medical school admission and neurosurgery residency.</p>
       <div class="action-steps">
         <div class="action-step active">
           <div class="action-step-dot">📚</div>
-          <div class="action-step-label">High School<br/><span>Now — Excel in sciences, build leadership, volunteer</span></div>
+          <div class="action-step-label">High School<br/><span>Now — CNA, Hospital, Research, Leadership</span></div>
         </div>
         <div class="action-step">
           <div class="action-step-dot">🎓</div>
-          <div class="action-step-label">Pre-Med Undergrad<br/><span>Fulfill prerequisites, MCAT, research</span></div>
+          <div class="action-step-label">Pre-Med Undergrad<br/><span>Prerequisites, MCAT, Research</span></div>
         </div>
         <div class="action-step">
           <div class="action-step-dot">⚕️</div>
-          <div class="action-step-label">Medical School<br/><span>MD degree, clinical rotations, USMLE</span></div>
+          <div class="action-step-label">Medical School<br/><span>MD degree, Rotations, USMLE</span></div>
         </div>
         <div class="action-step">
           <div class="action-step-dot">🏥</div>
@@ -738,7 +859,7 @@
         </div>
         <div class="action-step">
           <div class="action-step-dot">🏆</div>
-          <div class="action-step-label">Board Certified Practice<br/><span>ABNS certification, independent career</span></div>
+          <div class="action-step-label">Board Certified Practice<br/><span>ABNS, Independent Career</span></div>
         </div>
       </div>
     </div>
@@ -756,50 +877,45 @@
       <span class="section-label">Rubric Area 04</span>
       <h2 class="section-title">Skills, Awards &amp; Certifications</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Each skill, award, and credential presented here is linked to a specific requirement of a career in neurosurgery.</p>
+      <p class="section-subtitle">Each credential presented here is linked to a specific requirement of a career in neurosurgery.</p>
     </div>
 
     <!-- Awards -->
     <div class="awards-block reveal">
       <h3 class="sub-block-title">Awards &amp; Honors</h3>
       <div class="awards-grid">
-
         <div class="award-card">
           <div class="award-icon">🏅</div>
           <div class="award-body">
-            <div class="award-name"><em class="placeholder">[ Award Name — from LinkedIn ]</em></div>
-            <div class="award-org"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
-            <div class="award-connection"><em class="placeholder">[ Career requirement this award demonstrates — e.g., academic excellence required for medical school admission ]</em></div>
+            <div class="award-name">Leadership Award</div>
+            <div class="award-org">Cedarburg High School</div>
+            <div class="award-connection">Career requirement: neurosurgeons lead OR teams, residency programs, and academic departments — formal recognition of leadership directly maps to this responsibility.</div>
           </div>
         </div>
-
         <div class="award-card">
           <div class="award-icon">🏅</div>
           <div class="award-body">
-            <div class="award-name"><em class="placeholder">[ Award Name — from LinkedIn ]</em></div>
-            <div class="award-org"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
-            <div class="award-connection"><em class="placeholder">[ Career requirement this demonstrates ]</em></div>
+            <div class="award-name">HOSA Surgical Technologist — State Competitor</div>
+            <div class="award-org">HOSA – Future Health Professionals · 2026</div>
+            <div class="award-connection">Career requirement: direct knowledge of surgical sterile technique, instrument handling, and OR workflow — the exact environment in which neurosurgeons operate daily.</div>
           </div>
         </div>
-
         <div class="award-card">
           <div class="award-icon">🏅</div>
           <div class="award-body">
-            <div class="award-name">FBLA Career Portfolio Competitor</div>
-            <div class="award-org">Wisconsin FBLA · 2024–2025</div>
-            <div class="award-connection">Demonstrates professional career research, planning, and communication skills aligned with the professional development requirements of a physician.</div>
+            <div class="award-name">Student Visionary of the Year Candidate</div>
+            <div class="award-org">Blood Cancer United — Wisconsin · 2026</div>
+            <div class="award-connection">Career requirement: advocacy and fundraising for cancer research aligns with the neuro-oncology subspecialty and the physician's responsibility to advance medical science.</div>
           </div>
         </div>
-
         <div class="award-card">
           <div class="award-icon">🏅</div>
           <div class="award-body">
-            <div class="award-name"><em class="placeholder">[ Award / Honor — from LinkedIn ]</em></div>
-            <div class="award-org"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
-            <div class="award-connection"><em class="placeholder">[ Career requirement this demonstrates ]</em></div>
+            <div class="award-name">Class President — Class of 2027</div>
+            <div class="award-org">Cedarburg High School · 2024–Present</div>
+            <div class="award-connection">Career requirement: elected leadership of a student body demonstrates the communication, advocacy, and organizational skills essential to physician-leadership roles.</div>
           </div>
         </div>
-
       </div>
     </div>
 
@@ -810,17 +926,25 @@
         <div class="cert-card">
           <div class="cert-badge">✓</div>
           <div class="cert-body">
-            <div class="cert-name"><em class="placeholder">[ Certification Name — e.g. CPR/First Aid, CNA, etc. ]</em></div>
-            <div class="cert-issuer"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
-            <div class="cert-connection"><em class="placeholder">[ Why this matters for a neurosurgery career ]</em></div>
+            <div class="cert-name">Certified Nursing Assistant (CNA)</div>
+            <div class="cert-issuer">State of Wisconsin · 2026</div>
+            <div class="cert-connection">The CNA credential validates formal training in patient care, anatomy, infection control, and clinical documentation — foundational competencies that medical schools and residency programs value highly.</div>
           </div>
         </div>
-        <div class="cert-card">
-          <div class="cert-badge">✓</div>
+        <div class="cert-card future">
+          <div class="cert-badge">→</div>
           <div class="cert-body">
-            <div class="cert-name"><em class="placeholder">[ Certification / Credential — from LinkedIn ]</em></div>
-            <div class="cert-issuer"><em class="placeholder">[ Issuing Organization · Year ]</em></div>
-            <div class="cert-connection"><em class="placeholder">[ Career connection ]</em></div>
+            <div class="cert-name">USMLE Steps 1, 2 &amp; 3 (Future Goal)</div>
+            <div class="cert-issuer">FSMB / NBME</div>
+            <div class="cert-connection">Required for physician licensure in the United States. All three steps must be passed to practice medicine independently. High Step 1 scores are critical for neurosurgery residency competitiveness.</div>
+          </div>
+        </div>
+        <div class="cert-card future">
+          <div class="cert-badge">→</div>
+          <div class="cert-body">
+            <div class="cert-name">MD or DO Degree (Future Goal)</div>
+            <div class="cert-issuer">LCME / AOA-Accredited Medical School</div>
+            <div class="cert-connection">The required professional degree for physician licensure and neurosurgery residency eligibility. Admission requires a competitive GPA, MCAT score, clinical experience, and research background.</div>
           </div>
         </div>
         <div class="cert-card future">
@@ -828,21 +952,13 @@
           <div class="cert-body">
             <div class="cert-name">ABNS Board Certification (Future Goal)</div>
             <div class="cert-issuer">American Board of Neurological Surgery</div>
-            <div class="cert-connection">Required for independent neurosurgical practice. Obtained after completing residency and passing written and oral board examinations.</div>
-          </div>
-        </div>
-        <div class="cert-card future">
-          <div class="cert-badge">→</div>
-          <div class="cert-body">
-            <div class="cert-name">USMLE Licensure Steps 1, 2 &amp; 3 (Future Goal)</div>
-            <div class="cert-issuer">FSMB / NBME</div>
-            <div class="cert-connection">Required for physician licensure in the United States. All three steps must be passed to practice medicine independently.</div>
+            <div class="cert-connection">Required for independent neurosurgical practice. Obtained after completing the 7-year ACGME residency and passing written and oral board examinations administered by the ABNS.</div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Skills connected to career requirements -->
+    <!-- Skills -->
     <div class="skills-block reveal">
       <h3 class="sub-block-title">Skills Aligned to Neurosurgery Requirements</h3>
       <div class="skills-align-grid">
@@ -850,25 +966,25 @@
         <div class="skill-align-card">
           <div class="skill-align-header">
             <div class="skill-align-icon teal">🛠️</div>
-            <h4>Technical &amp; Scientific Skills</h4>
+            <h4>Clinical &amp; Technical Skills</h4>
           </div>
           <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Biology &amp; Life Sciences</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div>
+            <div class="skill-bar-label"><span>Direct Patient Care</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92%"></div></div>
           </div>
           <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Chemistry</span></div>
+            <div class="skill-bar-label"><span>Medical Triage</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Surgical Technique (HOSA)</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Medical Intensive Care</span></div>
             <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div>
           </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Research &amp; Analysis</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-label"><span><em class="placeholder">[ Skill from LinkedIn ]</em></span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75%"></div></div>
-          </div>
-          <p class="skill-career-note">Required because: neurosurgery demands mastery of human biology and chemistry at a molecular level for surgical planning and pharmacological management.</p>
+          <p class="skill-career-note">Required because: neurosurgeons must perform precise surgical interventions and manage critically ill patients — clinical skill development begins at the CNA and medical screener level.</p>
         </div>
 
         <div class="skill-align-card">
@@ -877,46 +993,46 @@
             <h4>Interpersonal &amp; Leadership Skills</h4>
           </div>
           <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Communication</span></div>
+            <div class="skill-bar-label"><span>Leadership (Class President)</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="94%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Community Service</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="90%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Patient Communication</span></div>
             <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="88%"></div></div>
           </div>
           <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Leadership</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="82%"></div></div>
+            <div class="skill-bar-label"><span>Team Collaboration</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="90%"></div></div>
           </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Teamwork &amp; Collaboration</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="85%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-label"><span><em class="placeholder">[ Skill from LinkedIn ]</em></span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill gold" data-width="78%"></div></div>
-          </div>
-          <p class="skill-career-note">Required because: neurosurgeons lead OR teams, communicate complex diagnoses to patients and families, and collaborate across specialties on every complex case.</p>
+          <p class="skill-career-note">Required because: neurosurgeons lead OR teams, communicate complex diagnoses to patients and families, and collaborate across specialties on every case — from trauma to elective tumor resection.</p>
         </div>
 
         <div class="skill-align-card">
           <div class="skill-align-header">
             <div class="skill-align-icon navy">🧠</div>
-            <h4>Cognitive &amp; Critical Thinking</h4>
+            <h4>Research &amp; Cognitive Skills</h4>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Oncology Research (MCW)</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill navy" data-width="86%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Evidence-Based Medicine</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill navy" data-width="84%"></div></div>
           </div>
           <div class="skill-bar-row">
             <div class="skill-bar-label"><span>Critical Thinking</span></div>
             <div class="skill-bar-track"><div class="skill-bar-fill navy" data-width="92%"></div></div>
           </div>
           <div class="skill-bar-row">
-            <div class="skill-bar-label"><span>Problem Solving</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill navy" data-width="88%"></div></div>
-          </div>
-          <div class="skill-bar-row">
             <div class="skill-bar-label"><span>Attention to Detail</span></div>
             <div class="skill-bar-track"><div class="skill-bar-fill navy" data-width="94%"></div></div>
           </div>
-          <div class="skill-bar-row">
-            <div class="skill-bar-label"><span><em class="placeholder">[ Skill from LinkedIn ]</em></span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill navy" data-width="80%"></div></div>
-          </div>
-          <p class="skill-career-note">Required because: intraoperative decision-making in neurosurgery is irreversible — exceptional reasoning and precision are non-negotiable.</p>
+          <p class="skill-career-note">Required because: intraoperative decision-making is irreversible, and neurosurgeons are expected to contribute to the scientific literature throughout their career — research ability is not optional in this specialty.</p>
         </div>
 
       </div>
@@ -939,7 +1055,6 @@
     </div>
 
     <div class="references-list">
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -947,7 +1062,6 @@
           <a href="https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -955,7 +1069,6 @@
           <a href="https://www.aans.org/en/Patients/Neurosurgical-Conditions-and-Treatments" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.aans.org ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -963,7 +1076,6 @@
           <a href="https://www.acgme.org/specialties/neurological-surgery/overview/" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.acgme.org/specialties/neurological-surgery/overview/ ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -971,7 +1083,6 @@
           <a href="https://www.aamc.org/data-reports/admissions-and-enrollment" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.aamc.org/data-reports/admissions-and-enrollment ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -979,7 +1090,6 @@
           <a href="https://www.abns.org" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.abns.org ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -987,7 +1097,6 @@
           <a href="https://www.nrmp.org/match-data-analytics/residency-data-reports/" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.nrmp.org/match-data-analytics/residency-data-reports/ ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -995,7 +1104,6 @@
           <a href="https://www.cns.org" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.cns.org ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -1003,7 +1111,6 @@
           <a href="https://www.medscape.com/slideshow/2024-compensation-overview-6016734" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.medscape.com/slideshow/2024-compensation-overview-6016734 ↗</a>
         </div>
       </div>
-
       <div class="reference-item reveal">
         <div class="reference-num"></div>
         <div class="reference-content">
@@ -1011,8 +1118,8 @@
           <a href="https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain" target="_blank" rel="noopener noreferrer" class="reference-link">https://www.ninds.nih.gov ↗</a>
         </div>
       </div>
-
     </div>
+
   </div>
 </section>
 
@@ -1024,7 +1131,9 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <h3>Mikaella Abdullayeva</h3>
-        <p>FBLA Career Portfolio — Secondary Division<br/>Career Focus: Neurosurgeon<br/>Wisconsin FBLA · 2024–2025</p>
+        <p>FBLA Career Portfolio — Secondary Division<br/>
+        Cedarburg High School · Class of 2027<br/>
+        Career Focus: Neurosurgeon · Wisconsin FBLA 2026–2027</p>
       </div>
       <div class="footer-col">
         <h4>Portfolio Sections</h4>
@@ -1048,7 +1157,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2024–2025 Mikaella Abdullayeva — FBLA Career Portfolio. Prepared for educational and competitive purposes.</p>
+      <p>© 2026–2027 Mikaella Abdullayeva — FBLA Career Portfolio. Prepared for educational and competitive purposes.</p>
       <div class="footer-badges">
         <span class="footer-badge">FBLA</span>
         <span class="footer-badge">Career Portfolio</span>

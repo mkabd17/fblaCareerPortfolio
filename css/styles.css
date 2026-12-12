@@ -181,10 +181,9 @@ em.placeholder {
 .hero-meta-value  { color: rgba(255,255,255,0.88); }
 .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-visual  { display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.hero-brain-svg {
-  width: 100%; max-width: 440px; border-radius: var(--radius-xl); overflow: hidden;
-  background: linear-gradient(135deg, #0d1f38, #0a1826);
-  aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center;
+.hero-illustration {
+  width: 100%; max-width: 480px; border-radius: var(--radius-xl); overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(22,140,145,0.2);
 }
 .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; width: 100%; max-width: 440px; }
 .hero-stat {
